@@ -1,0 +1,26 @@
+# Secrets — NEVER commit
+.agent-key
+*.key
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+*.tsbuildinfo
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Marp output
+pitch.pdf
+pitch.html
+
+# Cloned reference repo (kept local for offline reference)
+agentkit-shopify-demo/
