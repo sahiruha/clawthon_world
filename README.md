@@ -15,6 +15,7 @@ clawathon_world/
 ├── buyer.ts                  # OpenClaw-invokable buyer agent
 ├── skills/agent-trade.md     # OpenClaw skill that drives buyer.ts via exec
 ├── docs/
+│   ├── how-it-works.md       # 仕組み解説（プロトコル・暗号フロー・設計意図）
 │   ├── world-references.md   # World docs / SDK / MCP / Hat challenge links
 │   └── hat-challenge-plan.md # Step-by-step Hat acquisition plan
 ├── pitch.md                  # Marp pitch deck (10 slides)
